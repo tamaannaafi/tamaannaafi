@@ -30,7 +30,7 @@ I specialize in turning complex problems into simple, beautiful, and intuitive d
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,php,bootstrap,tailwind" />
+    <img src="https://skillicons.dev/icons?i=html,css,mysql,php,js,bootstrap,tailwind" />
   </a>
 </p>
 
