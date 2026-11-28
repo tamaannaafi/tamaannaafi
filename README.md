@@ -45,6 +45,6 @@ I specialize in turning complex problems into simple, beautiful, and intuitive d
 ---
 
 <p align="left" >
-  <img src="https://ghstats.dev/api/card?username=tamaannaafi&theme=tokyonight&hide_border=true" width="500" />
+  <img src="https://www.githubstats.tech/api/card?username=tamaannaafi&theme=tokyonight&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" width="500" />
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31sc5ufdj6dkj4h3rjppl7ymgode&cover_image=true&theme=default&show_offline=false&background_color=1a1b27&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=true" height="435" width="300" />
 </p>
